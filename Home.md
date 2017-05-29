@@ -2,7 +2,7 @@ Welcome to the arduino info wiki!
 
 * driver : http://www.neweducation.co.kr/edu/ch340.zip
 * 아두이노 공식 홈페이지 : https://www.arduino.cc/
-* 
+* 아두이노 스케치 다운로드 경로 : https://www.arduino.cc/en/Main/Donate
 * 장치 관리자 단축키 : Windows key + Pause break key
 * 저항값 계산 : https://www.digikey.kr/ko/resources/conversion-calculators/conversion-calculator-resistor-color-code-4-band
 * 가속도 센서 각도 소스 : http://www.jkelec.co.kr/img/sensors/manual/adxl335_gy61/adxl335_gy61_manual.html
