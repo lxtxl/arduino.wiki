@@ -8,4 +8,8 @@ Welcome to the arduino info wiki!
 * 가속도 센서 각도 소스 : http://www.jkelec.co.kr/img/sensors/manual/adxl335_gy61/adxl335_gy61_manual.html
 * 키보드 자판 이미지 : http://m.blog.naver.com/bora_365/220203877522
 
+## 저항값
+* 300옴 : 주 검 갈 금
+* 10K옴 : 갈 검 주 금
+
 서현철 : hcseo77@gmail.com
