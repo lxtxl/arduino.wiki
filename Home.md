@@ -12,5 +12,6 @@
 ## 저항값
 * 300옴 : 주 검 갈 금
 * 10K옴 : 갈 검 주 금
+* 저항읽는 법 : http://blog.daum.net/wikman/22
 
 서현철 : hcseo77@gmail.com
